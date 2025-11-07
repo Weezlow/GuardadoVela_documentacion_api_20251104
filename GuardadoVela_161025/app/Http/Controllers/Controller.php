@@ -1,14 +1,15 @@
 <?php
 
 namespace App\Http\Controllers;
-use OpenAPI\Attributes as OA;
+//use OpenAPI\Attributes as OA;
 
 
 /**
+ * @OA\OpenApi(
  * @OA\Info(
  *     version="1.0.0",
  *     title="Documentacion de API de Alexis Daniel Guardado Vela",
- *     description="API Desarrollada por Alexis Daniel Guardado Vela, para la Universidad Francisco Gavidia")
+ *     description="API Desarrollada por Alexis Daniel Guardado Vela, para la Universidad Francisco Gavidia",
  *     @OA\Contact(
  *         email="alexisguardadovela@gmail.com"
  *     ),
@@ -16,6 +17,7 @@ use OpenAPI\Attributes as OA;
  *         name="Apache 2.0",
  *         url="http://www.apache.org/Licenses/LICENSE-2.0.html")
  *     )
+ * )
  * )
  * 
  * @OA\Server(
